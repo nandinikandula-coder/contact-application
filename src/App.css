@@ -1,38 +1,203 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #0a0a0f;
+  color: #f0f0f8;
   min-height: 100vh;
+}
+
+/* ── NAVBAR ── */
+.navbar {
+  width: 100%;
+  background-color: #111118;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 0 32px;
+  height: 64px;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #f0f0f8;
+  letter-spacing: -0.02em;
+}
+
+.logout-button {
+  padding: 8px 20px;
+  border: 1px solid rgba(255, 51, 85, 0.4);
+  border-radius: 8px;
+  background-color: rgba(255, 51, 85, 0.08);
+  color: #ff3355;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.logout-button:hover {
+  background-color: rgba(255, 51, 85, 0.2);
+  border-color: rgba(255, 51, 85, 0.8);
+}
+
+/* ── PAGE ── */
+.page {
+  min-height: calc(100vh - 64px);
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 40px 16px;
+}
+
+/* ── CARD ── */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #13131a;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 40px 36px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+}
+
+/* ── TITLE ── */
+.title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #f0f0f8;
+  letter-spacing: -0.03em;
+  margin-bottom: 28px;
+  line-height: 1.1;
+}
+
+/* ── INPUT ── */
+.input {
+  width: 100%;
+  padding: 13px 16px;
+  margin-bottom: 14px;
+  background-color: #1c1c28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  color: #f0f0f8;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.93rem;
+  outline: none;
+  display: block;
+  transition: border-color 0.2s;
+}
+
+.input:hover {
+  border-color: rgba(108, 99, 255, 0.5);
+}
+
+/* ── TEXTAREA ── */
+.textarea {
+  width: 100%;
+  padding: 13px 16px;
+  margin-bottom: 14px;
+  background-color: #1c1c28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  color: #f0f0f8;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.93rem;
+  outline: none;
+  display: block;
+  min-height: 120px;
+  resize: vertical;
+  line-height: 1.6;
+  transition: border-color 0.2s;
+}
+
+.textarea:hover {
+  border-color: rgba(108, 99, 255, 0.5);
+}
+
+/* ── PRIMARY BUTTON ── */
+.button {
+  width: 100%;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #6c63ff;
   color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+  box-shadow: 0 4px 20px rgba(108, 99, 255, 0.35);
 }
 
-.App-link {
-  color: #61dafb;
+.button:hover {
+  background-color: #7b73ff;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(108, 99, 255, 0.5);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ── SWITCH TEXT ── */
+.switch-text {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #8888aa;
+  margin-bottom: 10px;
+}
+
+/* ── SWITCH BUTTON ── */
+.switch-button {
+  width: 100%;
+  padding: 11px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background-color: transparent;
+  color: #c0c0d8;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.switch-button:hover {
+  background-color: rgba(108, 99, 255, 0.1);
+  border-color: rgba(108, 99, 255, 0.4);
+  color: #f0f0f8;
+}
+
+/* ── ERROR / SUCCESS ── */
+.error {
+  color: #ff4d6d;
+  font-size: 0.875rem;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  background-color: rgba(255, 77, 109, 0.08);
+  border: 1px solid rgba(255, 77, 109, 0.2);
+  border-radius: 8px;
+}
+
+.success {
+  color: #00e5a0;
+  font-size: 0.875rem;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  background-color: rgba(0, 229, 160, 0.08);
+  border: 1px solid rgba(0, 229, 160, 0.2);
+  border-radius: 8px;
 }
